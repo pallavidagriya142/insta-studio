@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* App colours. "brand" is a warm deep red; easy to change later. */
+@theme inline {
+  --color-brand: #9f1239;
+  --font-sans: var(--font-noto-sans), var(--font-noto-devanagari), sans-serif;
+}
+
+body {
+  background: #fffaf5; /* soft cream */
+  color: #1c1917;
+  font-family: var(--font-sans);
+}
