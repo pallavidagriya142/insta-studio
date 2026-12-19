@@ -1,0 +1,11 @@
+{
+  "LanguageSwitch": {
+    "label": "Language"
+  },
+  "Home": {
+    "appName": "Dukaan Studio",
+    "tagline": "Model photos and reels for your shop, made with AI.",
+    "getStarted": "Get started (coming soon)",
+    "testLabel": "Step 3 test page"
+  }
+}
